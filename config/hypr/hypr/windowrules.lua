@@ -28,7 +28,7 @@ hl.window_rule({ match = { initial_title = "^(Spotify Free)$" }, opacity = "0.70
 hl.window_rule({ match = { initial_title = "^(Spotify Premium)$" }, opacity = "0.70 0.70" })
 hl.window_rule({ match = { class = "^(swaync-notification-window)$" }, opacity = "0.50 0.50" })
 
-hl.window_rule({ match = { class = "^(org.gnome.Nautilus)$" }, opacity = "0.90 1.00", float = true })
+hl.window_rule({ match = { class = "^(org.gnome.Nautilus)$" }, no_blur = false, opacity = "0.90 1.00", float = true })
 hl.window_rule({ match = { class = "^(com.github.rafostar.Clapper)$" }, opacity = "0.90 0.90", float = true })
 -- hl.window_rule({ match = { class = "^(com.github.tchx84.Flatseal)$" }, opacity = "0.80 0.80" }) -- Flatseal-Gtk
 hl.window_rule({ match = { class = "^(hu.kramo.Cartridges)$" }, opacity = "0.80 0.80" })
