@@ -33,13 +33,13 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("wl-paste --type text --watch cliphist store")
     hl.exec_cmd("wl-paste --type image --watch cliphist store")
     hl.exec_cmd(scrPath .. "/batterynotify.sh")
-    hl.exec_cmd("hypridle")
+    hl.exec_cmd("waypaper-daemon start")
     hl.exec_cmd("avizo-service")
     hl.exec_cmd("hyprpm reload -n")
     hl.exec_cmd("libinput-gestures")
     hl.exec_cmd("hyprswitch init --show-title --size-factor 4.5 --workspaces-per-row 6 &")
-    hl.exec_cmd("conky -c ~/.config/conky/Sargas/Sargas.conf")
-    hl.exec_cmd("conky -c ~/.config/conky/Auva/Auva2.conf")
+    hl.exec_cmd("~/CasualStuff/conky.AppImage -c ~/.config/conky/Sargas/Sargas.conf")
+    hl.exec_cmd("~/CasualStuff/conky.AppImage -c ~/.config/conky/Auva/Auva2.conf")
     hl.exec_cmd("power-daemon-mgr daemon")
     hl.exec_cmd("qs -c overview")
     hl.exec_cmd("sleep 2 && " .. scrPath .. "/resetxdgportal.sh")
@@ -112,7 +112,7 @@ hl.config({
     },
 
     misc = {
-        vrr = 3,
+        vrr = 1,
         disable_hyprland_logo = true,
         disable_splash_rendering = true,
         force_default_wallpaper = 0,
